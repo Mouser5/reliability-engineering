@@ -1,0 +1,6 @@
+failures: 388
+survivors: 802
+P: 0.6739495798
+Q: 0.3260504202
+hazard_min: 2.698650675e-05
+hazard_max: 6.280193237e-05

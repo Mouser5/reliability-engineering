@@ -1,0 +1,6 @@
+P_upper: 0.6080488834
+P_original: 0.9530808707
+Q_original: 0.04691912933
+majority_crossing: 2718.224237
+best_P: 0.997072449
+best_gain: 16.02675073

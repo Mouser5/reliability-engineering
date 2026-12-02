@@ -1,0 +1,8 @@
+states: 32
+working: 17
+failed: 15
+upper: 0.74558565
+P_enumeration: 0.94911713
+P_reduction: 0.94911713
+Q: 0.05088287
+total_probability: 1

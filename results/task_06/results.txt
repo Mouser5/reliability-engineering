@@ -1,0 +1,17 @@
+n: 100
+sum: 329071
+minimum: 1617.9
+maximum: 5131.2
+mu: 3290.71
+sigma: 622.7959154
+skew: 0.05477884319
+mu_graph: 3290.71
+sigma_graph: 624.8392882
+R2: 0.993798921
+D_plus: 0.05684323792
+D_minus: 0.04404498134
+D: 0.05684323792
+critical: 0.08960839753
+p_value: 0.600139986
+negative_probability: 6.327626728e-08
+area: 1
